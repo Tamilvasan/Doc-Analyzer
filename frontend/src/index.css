@@ -1,0 +1,91 @@
+@import 'tailwindcss/base';
+@import 'tailwindcss/components';
+@import 'tailwindcss/utilities';
+
+@layer base {
+  body {
+    @apply bg-slate-50 text-slate-900 transition-colors duration-500 font-sans antialiased selection:bg-brand-500/30;
+  }
+  body.dark {
+    @apply bg-slate-950 text-slate-100;
+  }
+}
+
+/* Premium Scrollbar */
+::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+
+::-webkit-scrollbar-track {
+  @apply bg-transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-slate-200 rounded-full hover:bg-slate-300 transition-colors duration-300;
+}
+
+.dark ::-webkit-scrollbar-thumb {
+  @apply bg-slate-800 hover:bg-slate-700;
+}
+
+/* Premium Layout utilities */
+.glass-panel {
+  @apply bg-white/70 backdrop-blur-xl border border-slate-200/50 shadow-xl shadow-slate-100/50 transition-all duration-300;
+}
+
+.dark .glass-panel {
+  @apply bg-slate-900/60 backdrop-blur-xl border border-slate-800/40 shadow-2xl shadow-black/30;
+}
+
+/* Glass Premium with fine border highlights */
+.glass-premium {
+  @apply bg-white/85 dark:bg-slate-900/75 backdrop-blur-xl border border-slate-200/40 dark:border-white/[0.06] shadow-xl dark:shadow-2xl dark:shadow-black/40 transition-all duration-300;
+}
+
+/* Card Glow Hover */
+.card-hover-glow {
+  @apply hover:border-brand-500/40 dark:hover:border-brand-500/30 hover:shadow-lg hover:shadow-brand-500/5 hover:-translate-y-0.5 transition-all duration-300;
+}
+
+.gradient-text {
+  @apply bg-gradient-to-r from-brand-600 via-royal-600 to-accent-600 bg-clip-text text-transparent;
+}
+
+.dark .gradient-text {
+  @apply bg-gradient-to-r from-brand-400 via-royal-500 to-accent-500 bg-clip-text text-transparent;
+}
+
+/* Interactive elements */
+.btn-primary {
+  @apply px-4 py-2.5 bg-gradient-to-r from-brand-600 to-royal-600 text-white rounded-xl font-medium hover:brightness-105 active:scale-[0.98] transition-all shadow-lg shadow-brand-600/10 hover:shadow-brand-600/20 duration-200;
+}
+
+.btn-secondary {
+  @apply px-4 py-2.5 border border-slate-200/80 dark:border-slate-800/80 hover:bg-slate-100/60 dark:hover:bg-slate-800/60 text-slate-700 dark:text-slate-200 rounded-xl font-medium active:scale-[0.98] transition-all duration-200;
+}
+
+/* Ambient glows */
+.ambient-glow {
+  @apply absolute rounded-full filter blur-[100px] opacity-[0.14] dark:opacity-[0.08] pointer-events-none;
+}
+
+/* Smooth input styling */
+.premium-input {
+  @apply w-full pl-10 pr-4 py-3 bg-white/40 dark:bg-slate-900/40 border border-slate-200/80 dark:border-slate-800/80 focus:border-brand-500 dark:focus:border-brand-400 focus:ring-1 focus:ring-brand-500 rounded-xl outline-none text-slate-800 dark:text-slate-200 text-sm transition-all duration-200 placeholder:text-slate-400/80;
+}
+
+/* Animations */
+.animate-spin-slow {
+  animation: spin 10s linear infinite;
+}
+
+/* Interactive card border animation (simulating running dashed line) */
+.upload-border-animated {
+  background-image: url("data:image/svg+xml,%3csvg width='100%25' height='100%25' xmlns='http://www.w3.org/2000/svg'%3e%3crect width='100%25' height='100%25' fill='none' rx='12' ry='12' stroke='%236366F1' stroke-width='2' stroke-dasharray='6%2c 6' stroke-dashoffset='0' stroke-linecap='square'/%3e%3c/svg%3e");
+}
+
+.dark .upload-border-animated {
+  background-image: url("data:image/svg+xml,%3csvg width='100%25' height='100%25' xmlns='http://www.w3.org/2000/svg'%3e%3crect width='100%25' height='100%25' fill='none' rx='12' ry='12' stroke='%23818CF8' stroke-width='1.5' stroke-dasharray='6%2c 6' stroke-dashoffset='0' stroke-linecap='square'/%3e%3c/svg%3e");
+}
+
